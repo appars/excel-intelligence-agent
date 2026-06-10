@@ -1,0 +1,16 @@
+month,region,product,revenue,cost,units,customer_satisfaction
+2025-01,North,Core Platform,124000,82000,410,8.2
+2025-01,South,Core Platform,98000,69000,335,7.8
+2025-01,West,Automation Suite,142000,87000,286,8.7
+2025-02,North,Core Platform,131500,84500,428,8.3
+2025-02,South,Automation Suite,109000,72000,220,8.1
+2025-02,West,Automation Suite,151000,90500,301,8.9
+2025-03,North,Core Platform,138000,87000,446,8.5
+2025-03,South,Core Platform,115000,75500,360,8.0
+2025-03,West,Automation Suite,158500,93000,317,9.0
+2025-04,North,Automation Suite,146000,91000,292,8.6
+2025-04,South,Core Platform,119000,77000,372,8.2
+2025-04,West,Automation Suite,164000,96500,329,9.1
+2025-05,North,Core Platform,152000,94000,470,8.8
+2025-05,South,Core Platform,121000,79000,381,8.1
+2025-05,West,Automation Suite,238000,99000,342,9.2
